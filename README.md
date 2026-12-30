@@ -54,9 +54,9 @@ Browser agents · Agent scope · 25 entries tracked
 | ---: | ------ | ------------ | ----- |
 | 1 | browser-control (Fable 5) **(new)** | Om Labs | [99.19%](https://github.com/omxyz/webvoyager) |
 | 2 | Alumnium **(new)** | Alumnium | [98.5%](https://alumnium.ai/blog/webvoyager-benchmark/) |
-| 3 | Webwright (Qwen3.8-Max) **(new)** | Beijing XingYun Digital Technology Co., Ltd | [97.39%](https://github.com/weiyali1/webwright-webvoyager) |
-| 4 | Surfer 2 | H Company | [97.1%](https://hcompany.ai/surfer-2) |
-| 5 | 53ON Harness (Qwen4 Max) **(new)** | 53ON | [94.5%](https://github.com/53on/webvoyager-615) |
+| 3 | 53ON Harness (Qwen4 Max) **(new)** | 53ON | [98.21%](https://github.com/53on/webvoyager-qwen4max/blob/8c89738bc0c9e7d26cfe95b6f4cabbf2a79685c6/README.md) |
+| 4 | Webwright (Qwen3.8-Max) **(new)** | Beijing XingYun Digital Technology Co., Ltd | [97.39%](https://github.com/weiyali1/webwright-webvoyager) |
+| 5 | Surfer 2 | H Company | [97.1%](https://hcompany.ai/surfer-2) |
 
 [See all 25 entries →](https://leaderboard.steel.dev/leaderboards/webvoyager)
 

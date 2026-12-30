@@ -26,6 +26,17 @@
     },
     {
       "rank": 3,
+      "systemName": "53ON Harness (Qwen4 Max)",
+      "organization": "53ON",
+      "scoreDisplay": "98.21%",
+      "scoreValue": 98.21,
+      "sourceUrl": "https://github.com/53on/webvoyager-qwen4max/blob/8c89738bc0c9e7d26cfe95b6f4cabbf2a79685c6/README.md",
+      "notesShort": "Self-reported, system-level; 604/615 after 24 of the 25 tasks that first failed were run again once with a repaired browser tool (first verdicts: 590/615, 95.93%); 57 travel dates moved, published before those tasks ran; in the last 96 tasks the agent's own check allows up to 3 runs before the judge; Claude Sonnet 5.5 judge with the WebVoyager prompt; owner passed human checks by hand; per-task verdicts and judged screenshots public.",
+      "reportedAt": "2026-12-29",
+      "isNew": true
+    },
+    {
+      "rank": 4,
       "systemName": "Webwright (Qwen3.8-Max)",
       "organization": "Beijing XingYun Digital Technology Co., Ltd",
       "scoreDisplay": "97.39%",
@@ -36,7 +47,7 @@
       "isNew": true
     },
     {
-      "rank": 4,
+      "rank": 5,
       "systemName": "Surfer 2",
       "organization": "H Company",
       "scoreDisplay": "97.1%",
@@ -44,17 +55,6 @@
       "sourceUrl": "https://hcompany.ai/surfer-2",
       "notesShort": "System-level orchestration with submitter-defined setup details.",
       "reportedAt": "2025-10"
-    },
-    {
-      "rank": 5,
-      "systemName": "53ON Harness (Qwen4 Max)",
-      "organization": "53ON",
-      "scoreDisplay": "94.5%",
-      "scoreValue": 94.5,
-      "sourceUrl": "https://github.com/53on/webvoyager-615/blob/f07528962db92d9c9edfec296a388a7386cebd55/README.md",
-      "notesShort": "Self-reported, system-level; 581/615 on the omxyz current set (50 dates moved to 2027); WebVoyager paper judge prompt with Claude Sonnet 5.5; re-runs only on the agent's own FAILED/BLOCKED/timeout (≤3) plus 14 after tool or environment fixes; no step cap (92.8% with 15); 93.3% without 7 successes that used a console; one run 79.2%; owner passed human checks by hand.",
-      "reportedAt": "2026-12-13",
-      "isNew": true
     },
     {
       "rank": 6,
@@ -145,7 +145,7 @@
       "reportedAt": "2024-11"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "systemName": "Operator",
       "organization": "OpenAI",
       "scoreDisplay": "87%",
